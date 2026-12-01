@@ -1,0 +1,142 @@
+# Source Generated with Decompyle++
+# File: minesweeper.cpython-311.pyc (Python 3.11)
+
+
+class XorLCG:
+    
+    def __init__(self, seed = None, a = None, c = None, m = (0xB83237EC9ED7A, 0x86F93655538B5, 0xA46DEB6B4F26A3, 0x8EF15469CABD3BDB4AF73512AF9, 0x1219DABD09F7EF), mask = ('seed', int, 'a', int, 'c', int, 'm', int, 'mask', int, 'return', None)):
+        '''
+    Lineal Congruential Generator:
+    X_(n + 1) = (a * X_n + c) (mod m)
+    '''
+        self.state = seed
+        self.mask = mask
+        self.a = a
+        self.c = c
+        self.m = m
+
+    
+    def next(self = None):
+        '''
+    Gets next random number.
+    '''
+        self.state = (self.a * self.state + self.c) % self.m
+        return self.state
+
+    
+    def randint(self = None, min_val = None, max_val = None):
+        '''
+    Gets next random integer.
+    '''
+        return min_val + self.next() % ((max_val - min_val) + 1)
+
+    
+    def random(self = None):
+        '''
+    Gets next random float.
+    '''
+        return self.next() / self.m
+
+
+
+class Minesweeper:
+    '''
+  Genera un tablero de Buscaminas mediante el
+  generador de número pseudoaleatorios XorLCG.
+  '''
+    
+    def __init__(self = None, rows = None, cols = None, mines = (8, 8, 10)):
+        pass
+    # WARNING: Decompyle incomplete
+
+    
+    def _place_mines(self):
+        placed = 0
+    # WARNING: Decompyle incomplete
+
+    
+    def _count_adjacent_mines(self = None, y = None, x = None):
+        if self.board[y][x] == '*':
+            return -1
+        count = None
+        for y_offset in (-1, 0, 1):
+            for x_offset in (-1, 0, 1):
+                if y_offset == 0 and x_offset == 0:
+                    continue
+                j = x + x_offset
+                i = y + y_offset
+                if  <= 0, i or 0, i < self.rows:
+                    pass
+                
+            if not  <= 0, j or 0, j < self.cols:
+                pass
+            
+            if self.board[i][j] == '*':
+                pass
+            return count
+
+    
+    def _calculate_numbers(self = None):
+        for y in range(self.rows):
+            for x in range(self.cols):
+                mine_count = self._count_adjacent_mines(y, x)
+                if mine_count > 0:
+                    self.board[y][x] = str(mine_count)
+                return None
+
+    
+    def reveal_all(self):
+        for row in self.board:
+            print(' '.join(row))
+            return None
+
+    
+    def count_numbers(self = None, num = None):
+        count = 0
+        for row in self.board:
+            for cell in row:
+                if not cell.isdigit():
+                    continue
+                if num == int(cell):
+                    count += 1
+                return count
+
+    
+    def get_flag(self):
+        '''
+    Necesita parámetros específicos para funcionar.
+    '''
+        positions = []
+        for y in range(self.rows):
+            for x in range(self.cols):
+                if self.board[y][x] == '1':
+                    positions.append((y, x))
+                yx_hex_codes = positions()
+                mask = [
+                    82,
+                    126,
+                    116,
+                    19,
+                    114,
+                    80,
+                    10,
+                    3,
+                    114,
+                    33,
+                    120,
+                    34,
+                    96,
+                    6,
+                    59,
+                    15,
+                    37,
+                    229,
+                    176,
+                    250]
+                message = (lambda .0: pass# WARNING: Decompyle incomplete
+)(zip(yx_hex_codes, mask)())
+                return f'''HL4{{{message}}}'''
+
+
+game = Minesweeper(rows = 10, cols = 10, mines = 25)
+game.reveal_all()

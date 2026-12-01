@@ -1,0 +1,1122 @@
+minesweeper.cpython-311.pyc (Python 3.11)
+[Code]
+    File Name: .\minesweeper.py
+    Object Name: <module>
+    Qualified Name: <module>
+    Arg Count: 0
+    Pos Only Arg Count: 0
+    KW Only Arg Count: 0
+    Stack Size: 5
+    Flags: 0x00000000
+    [Names]
+        'XorLCG'
+        'Minesweeper'
+        'game'
+        'reveal_all'
+    [Locals+Names]
+    [Constants]
+        [Code]
+            File Name: .\minesweeper.py
+            Object Name: XorLCG
+            Qualified Name: XorLCG
+            Arg Count: 0
+            Pos Only Arg Count: 0
+            KW Only Arg Count: 0
+            Stack Size: 13
+            Flags: 0x00000000
+            [Names]
+                '__name__'
+                '__module__'
+                '__qualname__'
+                'int'
+                '__init__'
+                'next'
+                'randint'
+                'float'
+                'random'
+            [Locals+Names]
+            [Constants]
+                'XorLCG'
+                0xB83237EC9ED7A
+                0x86F93655538B5
+                0xA46DEB6B4F26A3
+                0x8EF15469CABD3BDB4AF73512AF9
+                0x1219DABD09F7EF
+                'seed'
+                'a'
+                'c'
+                'm'
+                'mask'
+                'return'
+                None
+                [Code]
+                    File Name: .\minesweeper.py
+                    Object Name: __init__
+                    Qualified Name: XorLCG.__init__
+                    Arg Count: 6
+                    Pos Only Arg Count: 0
+                    KW Only Arg Count: 0
+                    Stack Size: 2
+                    Flags: 0x00000003 (CO_OPTIMIZED | CO_NEWLOCALS)
+                    [Names]
+                        'state'
+                        'mask'
+                        'a'
+                        'c'
+                        'm'
+                    [Locals+Names]
+                        'self'
+                        'seed'
+                        'a'
+                        'c'
+                        'm'
+                        'mask'
+                    [Constants]
+                        '\n    Lineal Congruential Generator:\n    X_(n + 1) = (a * X_n + c) (mod m)\n    '
+                        None
+                    [Disassembly]
+                        0       RESUME                          0
+                        2       LOAD_FAST                       1: seed
+                        4       LOAD_FAST                       0: self
+                        6       STORE_ATTR                      0: state
+                        16      LOAD_FAST                       5: mask
+                        18      LOAD_FAST                       0: self
+                        20      STORE_ATTR                      1: mask
+                        30      LOAD_FAST                       2: a
+                        32      LOAD_FAST                       0: self
+                        34      STORE_ATTR                      2: a
+                        44      LOAD_FAST                       3: c
+                        46      LOAD_FAST                       0: self
+                        48      STORE_ATTR                      3: c
+                        58      LOAD_FAST                       4: m
+                        60      LOAD_FAST                       0: self
+                        62      STORE_ATTR                      4: m
+                        72      LOAD_CONST                      1: None
+                        74      RETURN_VALUE                    
+                    [Exception Table]
+                [Code]
+                    File Name: .\minesweeper.py
+                    Object Name: next
+                    Qualified Name: XorLCG.next
+                    Arg Count: 1
+                    Pos Only Arg Count: 0
+                    KW Only Arg Count: 0
+                    Stack Size: 3
+                    Flags: 0x00000003 (CO_OPTIMIZED | CO_NEWLOCALS)
+                    [Names]
+                        'a'
+                        'state'
+                        'c'
+                        'm'
+                        'mask'
+                    [Locals+Names]
+                        'self'
+                    [Constants]
+                        '\n    Gets next random number.\n    '
+                    [Disassembly]
+                        0       RESUME                          0
+                        2       LOAD_FAST                       0: self
+                        4       LOAD_ATTR                       0: a
+                        14      LOAD_FAST                       0: self
+                        16      LOAD_ATTR                       1: state
+                        26      BINARY_OP                       5 (*)
+                        30      LOAD_FAST                       0: self
+                        32      LOAD_ATTR                       2: c
+                        42      BINARY_OP                       0 (+)
+                        46      LOAD_FAST                       0: self
+                        48      LOAD_ATTR                       3: m
+                        58      BINARY_OP                       6 (%)
+                        62      LOAD_FAST                       0: self
+                        64      STORE_ATTR                      1: state
+                        74      LOAD_FAST                       0: self
+                        76      COPY                            1
+                        78      LOAD_ATTR                       1: state
+                        88      LOAD_FAST                       0: self
+                        90      LOAD_ATTR                       4: mask
+                        100     BINARY_OP                       25 (^=)
+                        104     SWAP                            2
+                        106     STORE_ATTR                      1: state
+                        116     LOAD_FAST                       0: self
+                        118     LOAD_ATTR                       1: state
+                        128     RETURN_VALUE                    
+                    [Exception Table]
+                'min_val'
+                'max_val'
+                [Code]
+                    File Name: .\minesweeper.py
+                    Object Name: randint
+                    Qualified Name: XorLCG.randint
+                    Arg Count: 3
+                    Pos Only Arg Count: 0
+                    KW Only Arg Count: 0
+                    Stack Size: 4
+                    Flags: 0x00000003 (CO_OPTIMIZED | CO_NEWLOCALS)
+                    [Names]
+                        'next'
+                    [Locals+Names]
+                        'self'
+                        'min_val'
+                        'max_val'
+                    [Constants]
+                        '\n    Gets next random integer.\n    '
+                        1
+                    [Disassembly]
+                        0       RESUME                          0
+                        2       LOAD_FAST                       1: min_val
+                        4       LOAD_FAST                       0: self
+                        6       LOAD_METHOD                     0: next
+                        28      PRECALL                         0
+                        32      CALL                            0
+                        42      LOAD_FAST                       2: max_val
+                        44      LOAD_FAST                       1: min_val
+                        46      BINARY_OP                       10 (-)
+                        50      LOAD_CONST                      1: 1
+                        52      BINARY_OP                       0 (+)
+                        56      BINARY_OP                       6 (%)
+                        60      BINARY_OP                       0 (+)
+                        64      RETURN_VALUE                    
+                    [Exception Table]
+                [Code]
+                    File Name: .\minesweeper.py
+                    Object Name: random
+                    Qualified Name: XorLCG.random
+                    Arg Count: 1
+                    Pos Only Arg Count: 0
+                    KW Only Arg Count: 0
+                    Stack Size: 2
+                    Flags: 0x00000003 (CO_OPTIMIZED | CO_NEWLOCALS)
+                    [Names]
+                        'next'
+                        'm'
+                    [Locals+Names]
+                        'self'
+                    [Constants]
+                        '\n    Gets next random float.\n    '
+                    [Disassembly]
+                        0       RESUME                          0
+                        2       LOAD_FAST                       0: self
+                        4       LOAD_METHOD                     0: next
+                        26      PRECALL                         0
+                        30      CALL                            0
+                        40      LOAD_FAST                       0: self
+                        42      LOAD_ATTR                       1: m
+                        52      BINARY_OP                       11 (/)
+                        56      RETURN_VALUE                    
+                    [Exception Table]
+                (
+                    0xB83237EC9ED7A
+                    0x86F93655538B5
+                    0xA46DEB6B4F26A3
+                    0x8EF15469CABD3BDB4AF73512AF9
+                    0x1219DABD09F7EF
+                )
+            [Disassembly]
+                0       RESUME                          0
+                2       LOAD_NAME                       0: __name__
+                4       STORE_NAME                      1: __module__
+                6       LOAD_CONST                      0: 'XorLCG'
+                8       STORE_NAME                      2: __qualname__
+                10      NOP                             
+                12      NOP                             
+                14      NOP                             
+                16      NOP                             
+                18      NOP                             
+                20      LOAD_CONST                      19: (0xB83237EC9ED7A, 0x86F93655538B5, 0xA46DEB6B4F26A3, 0x8EF15469CABD3BDB4AF73512AF9, 0x1219DABD09F7EF)
+                22      LOAD_CONST                      6: 'seed'
+                24      LOAD_NAME                       3: int
+                26      LOAD_CONST                      7: 'a'
+                28      LOAD_NAME                       3: int
+                30      LOAD_CONST                      8: 'c'
+                32      LOAD_NAME                       3: int
+                34      LOAD_CONST                      9: 'm'
+                36      LOAD_NAME                       3: int
+                38      LOAD_CONST                      10: 'mask'
+                40      LOAD_NAME                       3: int
+                42      LOAD_CONST                      11: 'return'
+                44      LOAD_CONST                      12: None
+                46      BUILD_TUPLE                     12
+                48      LOAD_CONST                      13: <CODE> __init__
+                50      MAKE_FUNCTION                   5
+                52      STORE_NAME                      4: __init__
+                54      LOAD_CONST                      11: 'return'
+                56      LOAD_NAME                       3: int
+                58      BUILD_TUPLE                     2
+                60      LOAD_CONST                      14: <CODE> next
+                62      MAKE_FUNCTION                   4
+                64      STORE_NAME                      5: next
+                66      LOAD_CONST                      15: 'min_val'
+                68      LOAD_NAME                       3: int
+                70      LOAD_CONST                      16: 'max_val'
+                72      LOAD_NAME                       3: int
+                74      LOAD_CONST                      11: 'return'
+                76      LOAD_NAME                       3: int
+                78      BUILD_TUPLE                     6
+                80      LOAD_CONST                      17: <CODE> randint
+                82      MAKE_FUNCTION                   4
+                84      STORE_NAME                      6: randint
+                86      LOAD_CONST                      11: 'return'
+                88      LOAD_NAME                       7: float
+                90      BUILD_TUPLE                     2
+                92      LOAD_CONST                      18: <CODE> random
+                94      MAKE_FUNCTION                   4
+                96      STORE_NAME                      8: random
+                98      LOAD_CONST                      12: None
+                100     RETURN_VALUE                    
+            [Exception Table]
+        'XorLCG'
+        [Code]
+            File Name: .\minesweeper.py
+            Object Name: Minesweeper
+            Qualified Name: Minesweeper
+            Arg Count: 0
+            Pos Only Arg Count: 0
+            KW Only Arg Count: 0
+            Stack Size: 7
+            Flags: 0x00000000
+            [Names]
+                '__name__'
+                '__module__'
+                '__qualname__'
+                '__doc__'
+                'int'
+                '__init__'
+                '_place_mines'
+                '_count_adjacent_mines'
+                '_calculate_numbers'
+                'reveal_all'
+                'count_numbers'
+                'get_flag'
+            [Locals+Names]
+            [Constants]
+                'Minesweeper'
+                '\n  Genera un tablero de Buscaminas mediante el\n  generador de número pseudoaleatorios XorLCG.\n  '
+                8
+                10
+                'rows'
+                'cols'
+                'mines'
+                [Code]
+                    File Name: .\minesweeper.py
+                    Object Name: __init__
+                    Qualified Name: Minesweeper.__init__
+                    Arg Count: 4
+                    Pos Only Arg Count: 0
+                    KW Only Arg Count: 0
+                    Stack Size: 4
+                    Flags: 0x00000003 (CO_OPTIMIZED | CO_NEWLOCALS)
+                    [Names]
+                        'XorLCG'
+                        'generator'
+                        'rows'
+                        'cols'
+                        'mines'
+                        'range'
+                        'board'
+                        '_place_mines'
+                        '_calculate_numbers'
+                    [Locals+Names]
+                        'self'
+                        'rows'
+                        'cols'
+                        'mines'
+                    [Constants]
+                        None
+                        0x1B91D8CEF1EFA1
+                        0x1D71D52DDB3FCA
+                        (
+                            'seed'
+                            'mask'
+                        )
+                        [Code]
+                            File Name: .\minesweeper.py
+                            Object Name: <listcomp>
+                            Qualified Name: Minesweeper.__init__.<locals>.<listcomp>
+                            Arg Count: 1
+                            Pos Only Arg Count: 0
+                            KW Only Arg Count: 0
+                            Stack Size: 6
+                            Flags: 0x00000013 (CO_OPTIMIZED | CO_NEWLOCALS | CO_NESTED)
+                            [Names]
+                                'range'
+                            [Locals+Names]
+                                '.0'
+                                '_'
+                                'cols'
+                            [Constants]
+                                [Code]
+                                    File Name: .\minesweeper.py
+                                    Object Name: <listcomp>
+                                    Qualified Name: Minesweeper.__init__.<locals>.<listcomp>.<listcomp>
+                                    Arg Count: 1
+                                    Pos Only Arg Count: 0
+                                    KW Only Arg Count: 0
+                                    Stack Size: 3
+                                    Flags: 0x00000013 (CO_OPTIMIZED | CO_NEWLOCALS | CO_NESTED)
+                                    [Names]
+                                    [Locals+Names]
+                                        '.0'
+                                        '_'
+                                    [Constants]
+                                        ' '
+                                    [Disassembly]
+                                        0       RESUME                          0
+                                        2       BUILD_LIST                      0
+                                        4       LOAD_FAST                       0: .0
+                                        6       FOR_ITER                        4 (to 16)
+                                        8       STORE_FAST                      1: _
+                                        10      LOAD_CONST                      0: ' '
+                                        12      LIST_APPEND                     2
+                                        14      JUMP_BACKWARD                   5 (to 6)
+                                        16      RETURN_VALUE                    
+                                    [Exception Table]
+                            [Disassembly]
+                                0       COPY_FREE_VARS                  1
+                                2       RESUME                          0
+                                4       BUILD_LIST                      0
+                                6       LOAD_FAST                       0: .0
+                                8       FOR_ITER                        27 (to 64)
+                                10      STORE_FAST                      1: _
+                                12      LOAD_CONST                      0: <CODE> <listcomp>
+                                14      MAKE_FUNCTION                   0
+                                16      LOAD_GLOBAL                     1: NULL + range
+                                28      LOAD_DEREF                      2: cols
+                                30      PRECALL                         1
+                                34      CALL                            1
+                                44      GET_ITER                        
+                                46      PRECALL                         0
+                                50      CALL                            0
+                                60      LIST_APPEND                     2
+                                62      JUMP_BACKWARD                   28 (to 8)
+                                64      RETURN_VALUE                    
+                            [Exception Table]
+                    [Disassembly]
+                        0       MAKE_CELL                       2: cols
+                        2       RESUME                          0
+                        4       LOAD_GLOBAL                     1: NULL + XorLCG
+                        16      LOAD_CONST                      1: 0x1B91D8CEF1EFA1
+                        18      LOAD_CONST                      2: 0x1D71D52DDB3FCA
+                        20      KW_NAMES                        3: ('seed', 'mask')
+                        22      PRECALL                         2
+                        26      CALL                            2
+                        36      LOAD_FAST                       0: self
+                        38      STORE_ATTR                      1: generator
+                        48      LOAD_FAST                       1: rows
+                        50      LOAD_FAST                       0: self
+                        52      STORE_ATTR                      2: rows
+                        62      LOAD_DEREF                      2: cols
+                        64      LOAD_FAST                       0: self
+                        66      STORE_ATTR                      3: cols
+                        76      LOAD_FAST                       3: mines
+                        78      LOAD_FAST                       0: self
+                        80      STORE_ATTR                      4: mines
+                        90      LOAD_CLOSURE                    2: cols
+                        92      BUILD_TUPLE                     1
+                        94      LOAD_CONST                      4: <CODE> <listcomp>
+                        96      MAKE_FUNCTION                   8
+                        98      LOAD_GLOBAL                     11: NULL + range
+                        110     LOAD_FAST                       1: rows
+                        112     PRECALL                         1
+                        116     CALL                            1
+                        126     GET_ITER                        
+                        128     PRECALL                         0
+                        132     CALL                            0
+                        142     LOAD_FAST                       0: self
+                        144     STORE_ATTR                      6: board
+                        154     LOAD_FAST                       0: self
+                        156     LOAD_METHOD                     7: _place_mines
+                        178     PRECALL                         0
+                        182     CALL                            0
+                        192     POP_TOP                         
+                        194     LOAD_FAST                       0: self
+                        196     LOAD_METHOD                     8: _calculate_numbers
+                        218     PRECALL                         0
+                        222     CALL                            0
+                        232     POP_TOP                         
+                        234     LOAD_CONST                      0: None
+                        236     RETURN_VALUE                    
+                    [Exception Table]
+                [Code]
+                    File Name: .\minesweeper.py
+                    Object Name: _place_mines
+                    Qualified Name: Minesweeper._place_mines
+                    Arg Count: 1
+                    Pos Only Arg Count: 0
+                    KW Only Arg Count: 0
+                    Stack Size: 5
+                    Flags: 0x00000003 (CO_OPTIMIZED | CO_NEWLOCALS)
+                    [Names]
+                        'mines'
+                        'generator'
+                        'randint'
+                        'rows'
+                        'cols'
+                        'board'
+                    [Locals+Names]
+                        'self'
+                        'placed'
+                        'y'
+                        'x'
+                    [Constants]
+                        None
+                        0
+                        1
+                        '*'
+                    [Disassembly]
+                        0       RESUME                          0
+                        2       LOAD_CONST                      1: 0
+                        4       STORE_FAST                      1: placed
+                        6       LOAD_FAST                       1: placed
+                        8       LOAD_FAST                       0: self
+                        10      LOAD_ATTR                       0: mines
+                        20      COMPARE_OP                      0 (<)
+                        26      POP_JUMP_FORWARD_IF_FALSE       127 (to 282)
+                        28      LOAD_FAST                       0: self
+                        30      LOAD_ATTR                       1: generator
+                        40      LOAD_METHOD                     2: randint
+                        62      LOAD_CONST                      1: 0
+                        64      LOAD_FAST                       0: self
+                        66      LOAD_ATTR                       3: rows
+                        76      LOAD_CONST                      2: 1
+                        78      BINARY_OP                       10 (-)
+                        82      PRECALL                         2
+                        86      CALL                            2
+                        96      STORE_FAST                      2: y
+                        98      LOAD_FAST                       0: self
+                        100     LOAD_ATTR                       1: generator
+                        110     LOAD_METHOD                     2: randint
+                        132     LOAD_CONST                      1: 0
+                        134     LOAD_FAST                       0: self
+                        136     LOAD_ATTR                       4: cols
+                        146     LOAD_CONST                      2: 1
+                        148     BINARY_OP                       10 (-)
+                        152     PRECALL                         2
+                        156     CALL                            2
+                        166     STORE_FAST                      3: x
+                        168     LOAD_FAST                       0: self
+                        170     LOAD_ATTR                       5: board
+                        180     LOAD_FAST                       2: y
+                        182     BINARY_SUBSCR                   
+                        192     LOAD_FAST                       3: x
+                        194     BINARY_SUBSCR                   
+                        204     LOAD_CONST                      3: '*'
+                        206     COMPARE_OP                      3 (!=)
+                        212     POP_JUMP_FORWARD_IF_FALSE       21 (to 256)
+                        214     LOAD_CONST                      3: '*'
+                        216     LOAD_FAST                       0: self
+                        218     LOAD_ATTR                       5: board
+                        228     LOAD_FAST                       2: y
+                        230     BINARY_SUBSCR                   
+                        240     LOAD_FAST                       3: x
+                        242     STORE_SUBSCR                    
+                        246     LOAD_FAST                       1: placed
+                        248     LOAD_CONST                      2: 1
+                        250     BINARY_OP                       13 (+=)
+                        254     STORE_FAST                      1: placed
+                        256     LOAD_FAST                       1: placed
+                        258     LOAD_FAST                       0: self
+                        260     LOAD_ATTR                       0: mines
+                        270     COMPARE_OP                      0 (<)
+                        276     POP_JUMP_BACKWARD_IF_TRUE       125 (to 28)
+                        278     LOAD_CONST                      0: None
+                        280     RETURN_VALUE                    
+                        282     LOAD_CONST                      0: None
+                        284     RETURN_VALUE                    
+                    [Exception Table]
+                'y'
+                'x'
+                'return'
+                [Code]
+                    File Name: .\minesweeper.py
+                    Object Name: _count_adjacent_mines
+                    Qualified Name: Minesweeper._count_adjacent_mines
+                    Arg Count: 3
+                    Pos Only Arg Count: 0
+                    KW Only Arg Count: 0
+                    Stack Size: 5
+                    Flags: 0x00000003 (CO_OPTIMIZED | CO_NEWLOCALS)
+                    [Names]
+                        'board'
+                        'rows'
+                        'cols'
+                    [Locals+Names]
+                        'self'
+                        'y'
+                        'x'
+                        'count'
+                        'y_offset'
+                        'x_offset'
+                        'i'
+                        'j'
+                    [Constants]
+                        None
+                        '*'
+                        -1
+                        0
+                        (
+                            -1
+                            0
+                            1
+                        )
+                        1
+                    [Disassembly]
+                        0       RESUME                          0
+                        2       LOAD_FAST                       0: self
+                        4       LOAD_ATTR                       0: board
+                        14      LOAD_FAST                       1: y
+                        16      BINARY_SUBSCR                   
+                        26      LOAD_FAST                       2: x
+                        28      BINARY_SUBSCR                   
+                        38      LOAD_CONST                      1: '*'
+                        40      COMPARE_OP                      2 (==)
+                        46      POP_JUMP_FORWARD_IF_FALSE       2 (to 52)
+                        48      LOAD_CONST                      2: -1
+                        50      RETURN_VALUE                    
+                        52      LOAD_CONST                      3: 0
+                        54      STORE_FAST                      3: count
+                        56      LOAD_CONST                      4: (-1, 0, 1)
+                        58      GET_ITER                        
+                        60      FOR_ITER                        100 (to 262)
+                        62      STORE_FAST                      4: y_offset
+                        64      LOAD_CONST                      4: (-1, 0, 1)
+                        66      GET_ITER                        
+                        68      FOR_ITER                        95 (to 260)
+                        70      STORE_FAST                      5: x_offset
+                        72      LOAD_FAST                       4: y_offset
+                        74      LOAD_CONST                      3: 0
+                        76      COMPARE_OP                      2 (==)
+                        82      POP_JUMP_FORWARD_IF_FALSE       7 (to 98)
+                        84      LOAD_FAST                       5: x_offset
+                        86      LOAD_CONST                      3: 0
+                        88      COMPARE_OP                      2 (==)
+                        94      POP_JUMP_FORWARD_IF_FALSE       1 (to 98)
+                        96      JUMP_BACKWARD                   15 (to 68)
+                        98      LOAD_FAST                       1: y
+                        100     LOAD_FAST                       4: y_offset
+                        102     BINARY_OP                       0 (+)
+                        106     LOAD_FAST                       2: x
+                        108     LOAD_FAST                       5: x_offset
+                        110     BINARY_OP                       0 (+)
+                        114     STORE_FAST                      7: j
+                        116     STORE_FAST                      6: i
+                        118     LOAD_CONST                      3: 0
+                        120     LOAD_FAST                       6: i
+                        122     SWAP                            2
+                        124     COPY                            2
+                        126     COMPARE_OP                      1 (<=)
+                        132     POP_JUMP_FORWARD_IF_FALSE       11 (to 156)
+                        134     LOAD_FAST                       0: self
+                        136     LOAD_ATTR                       1: rows
+                        146     COMPARE_OP                      0 (<)
+                        152     POP_JUMP_FORWARD_IF_FALSE       23 (to 200)
+                        154     JUMP_FORWARD                    2 (to 160)
+                        156     POP_TOP                         
+                        158     JUMP_FORWARD                    20 (to 200)
+                        160     LOAD_CONST                      3: 0
+                        162     LOAD_FAST                       7: j
+                        164     SWAP                            2
+                        166     COPY                            2
+                        168     COMPARE_OP                      1 (<=)
+                        174     POP_JUMP_FORWARD_IF_FALSE       11 (to 198)
+                        176     LOAD_FAST                       0: self
+                        178     LOAD_ATTR                       2: cols
+                        188     COMPARE_OP                      0 (<)
+                        194     POP_JUMP_FORWARD_IF_TRUE        3 (to 202)
+                        196     JUMP_FORWARD                    1 (to 200)
+                        198     POP_TOP                         
+                        200     JUMP_BACKWARD                   67 (to 68)
+                        202     LOAD_FAST                       0: self
+                        204     LOAD_ATTR                       0: board
+                        214     LOAD_FAST                       6: i
+                        216     BINARY_SUBSCR                   
+                        226     LOAD_FAST                       7: j
+                        228     BINARY_SUBSCR                   
+                        238     LOAD_CONST                      1: '*'
+                        240     COMPARE_OP                      2 (==)
+                        246     POP_JUMP_FORWARD_IF_FALSE       5 (to 258)
+                        248     LOAD_FAST                       3: count
+                        250     LOAD_CONST                      5: 1
+                        252     BINARY_OP                       13 (+=)
+                        256     STORE_FAST                      3: count
+                        258     JUMP_BACKWARD                   96 (to 68)
+                        260     JUMP_BACKWARD                   101 (to 60)
+                        262     LOAD_FAST                       3: count
+                        264     RETURN_VALUE                    
+                    [Exception Table]
+                None
+                [Code]
+                    File Name: .\minesweeper.py
+                    Object Name: _calculate_numbers
+                    Qualified Name: Minesweeper._calculate_numbers
+                    Arg Count: 1
+                    Pos Only Arg Count: 0
+                    KW Only Arg Count: 0
+                    Stack Size: 6
+                    Flags: 0x00000003 (CO_OPTIMIZED | CO_NEWLOCALS)
+                    [Names]
+                        'range'
+                        'rows'
+                        'cols'
+                        '_count_adjacent_mines'
+                        'str'
+                        'board'
+                    [Locals+Names]
+                        'self'
+                        'y'
+                        'x'
+                        'mine_count'
+                    [Constants]
+                        None
+                        0
+                    [Disassembly]
+                        0       RESUME                          0
+                        2       LOAD_GLOBAL                     1: NULL + range
+                        14      LOAD_FAST                       0: self
+                        16      LOAD_ATTR                       1: rows
+                        26      PRECALL                         1
+                        30      CALL                            1
+                        40      GET_ITER                        
+                        42      FOR_ITER                        82 (to 208)
+                        44      STORE_FAST                      1: y
+                        46      LOAD_GLOBAL                     1: NULL + range
+                        58      LOAD_FAST                       0: self
+                        60      LOAD_ATTR                       2: cols
+                        70      PRECALL                         1
+                        74      CALL                            1
+                        84      GET_ITER                        
+                        86      FOR_ITER                        59 (to 206)
+                        88      STORE_FAST                      2: x
+                        90      LOAD_FAST                       0: self
+                        92      LOAD_METHOD                     3: _count_adjacent_mines
+                        114     LOAD_FAST                       1: y
+                        116     LOAD_FAST                       2: x
+                        118     PRECALL                         2
+                        122     CALL                            2
+                        132     STORE_FAST                      3: mine_count
+                        134     LOAD_FAST                       3: mine_count
+                        136     LOAD_CONST                      1: 0
+                        138     COMPARE_OP                      4 (>)
+                        144     POP_JUMP_FORWARD_IF_FALSE       29 (to 204)
+                        146     LOAD_GLOBAL                     9: NULL + str
+                        158     LOAD_FAST                       3: mine_count
+                        160     PRECALL                         1
+                        164     CALL                            1
+                        174     LOAD_FAST                       0: self
+                        176     LOAD_ATTR                       5: board
+                        186     LOAD_FAST                       1: y
+                        188     BINARY_SUBSCR                   
+                        198     LOAD_FAST                       2: x
+                        200     STORE_SUBSCR                    
+                        204     JUMP_BACKWARD                   60 (to 86)
+                        206     JUMP_BACKWARD                   83 (to 42)
+                        208     LOAD_CONST                      0: None
+                        210     RETURN_VALUE                    
+                    [Exception Table]
+                [Code]
+                    File Name: .\minesweeper.py
+                    Object Name: reveal_all
+                    Qualified Name: Minesweeper.reveal_all
+                    Arg Count: 1
+                    Pos Only Arg Count: 0
+                    KW Only Arg Count: 0
+                    Stack Size: 6
+                    Flags: 0x00000003 (CO_OPTIMIZED | CO_NEWLOCALS)
+                    [Names]
+                        'board'
+                        'print'
+                        'join'
+                    [Locals+Names]
+                        'self'
+                        'row'
+                    [Constants]
+                        None
+                        ' '
+                    [Disassembly]
+                        0       RESUME                          0
+                        2       LOAD_FAST                       0: self
+                        4       LOAD_ATTR                       0: board
+                        14      GET_ITER                        
+                        16      FOR_ITER                        36 (to 90)
+                        18      STORE_FAST                      1: row
+                        20      LOAD_GLOBAL                     3: NULL + print
+                        32      LOAD_CONST                      1: ' '
+                        34      LOAD_METHOD                     2: join
+                        56      LOAD_FAST                       1: row
+                        58      PRECALL                         1
+                        62      CALL                            1
+                        72      PRECALL                         1
+                        76      CALL                            1
+                        86      POP_TOP                         
+                        88      JUMP_BACKWARD                   37 (to 16)
+                        90      LOAD_CONST                      0: None
+                        92      RETURN_VALUE                    
+                    [Exception Table]
+                'num'
+                [Code]
+                    File Name: .\minesweeper.py
+                    Object Name: count_numbers
+                    Qualified Name: Minesweeper.count_numbers
+                    Arg Count: 2
+                    Pos Only Arg Count: 0
+                    KW Only Arg Count: 0
+                    Stack Size: 6
+                    Flags: 0x00000003 (CO_OPTIMIZED | CO_NEWLOCALS)
+                    [Names]
+                        'board'
+                        'isdigit'
+                        'int'
+                    [Locals+Names]
+                        'self'
+                        'num'
+                        'count'
+                        'row'
+                        'cell'
+                    [Constants]
+                        None
+                        0
+                        1
+                    [Disassembly]
+                        0       RESUME                          0
+                        2       LOAD_CONST                      1: 0
+                        4       STORE_FAST                      2: count
+                        6       LOAD_FAST                       0: self
+                        8       LOAD_ATTR                       0: board
+                        18      GET_ITER                        
+                        20      FOR_ITER                        52 (to 126)
+                        22      STORE_FAST                      3: row
+                        24      LOAD_FAST                       3: row
+                        26      GET_ITER                        
+                        28      FOR_ITER                        47 (to 124)
+                        30      STORE_FAST                      4: cell
+                        32      LOAD_FAST                       4: cell
+                        34      LOAD_METHOD                     1: isdigit
+                        56      PRECALL                         0
+                        60      CALL                            0
+                        70      POP_JUMP_FORWARD_IF_TRUE        1 (to 74)
+                        72      JUMP_BACKWARD                   23 (to 28)
+                        74      LOAD_FAST                       1: num
+                        76      LOAD_GLOBAL                     5: NULL + int
+                        88      LOAD_FAST                       4: cell
+                        90      PRECALL                         1
+                        94      CALL                            1
+                        104     COMPARE_OP                      2 (==)
+                        110     POP_JUMP_FORWARD_IF_FALSE       5 (to 122)
+                        112     LOAD_FAST                       2: count
+                        114     LOAD_CONST                      2: 1
+                        116     BINARY_OP                       13 (+=)
+                        120     STORE_FAST                      2: count
+                        122     JUMP_BACKWARD                   48 (to 28)
+                        124     JUMP_BACKWARD                   53 (to 20)
+                        126     LOAD_FAST                       2: count
+                        128     RETURN_VALUE                    
+                    [Exception Table]
+                [Code]
+                    File Name: .\minesweeper.py
+                    Object Name: get_flag
+                    Qualified Name: Minesweeper.get_flag
+                    Arg Count: 1
+                    Pos Only Arg Count: 0
+                    KW Only Arg Count: 0
+                    Stack Size: 7
+                    Flags: 0x00000003 (CO_OPTIMIZED | CO_NEWLOCALS)
+                    [Names]
+                        'range'
+                        'rows'
+                        'cols'
+                        'board'
+                        'append'
+                        'join'
+                        'zip'
+                    [Locals+Names]
+                        'self'
+                        'positions'
+                        'y'
+                        'x'
+                        'yx_hex_codes'
+                        'mask'
+                        'message'
+                    [Constants]
+                        '\n    Necesita parámetros específicos para funcionar.\n    '
+                        '1'
+                        [Code]
+                            File Name: .\minesweeper.py
+                            Object Name: <listcomp>
+                            Qualified Name: Minesweeper.get_flag.<locals>.<listcomp>
+                            Arg Count: 1
+                            Pos Only Arg Count: 0
+                            KW Only Arg Count: 0
+                            Stack Size: 6
+                            Flags: 0x00000013 (CO_OPTIMIZED | CO_NEWLOCALS | CO_NESTED)
+                            [Names]
+                                'int'
+                            [Locals+Names]
+                                '.0'
+                                'y'
+                                'x'
+                            [Constants]
+                                16
+                            [Disassembly]
+                                0       RESUME                          0
+                                2       BUILD_LIST                      0
+                                4       LOAD_FAST                       0: .0
+                                6       FOR_ITER                        25 (to 58)
+                                8       UNPACK_SEQUENCE                 2
+                                12      STORE_FAST                      1: y
+                                14      STORE_FAST                      2: x
+                                16      LOAD_GLOBAL                     1: NULL + int
+                                28      LOAD_FAST                       1: y
+                                30      FORMAT_VALUE                    0 (FVC_NONE)
+                                32      LOAD_FAST                       2: x
+                                34      FORMAT_VALUE                    0 (FVC_NONE)
+                                36      BUILD_STRING                    2
+                                38      LOAD_CONST                      0: 16
+                                40      PRECALL                         2
+                                44      CALL                            2
+                                54      LIST_APPEND                     2
+                                56      JUMP_BACKWARD                   26 (to 6)
+                                58      RETURN_VALUE                    
+                            [Exception Table]
+                        (
+                            82
+                            126
+                            116
+                            19
+                            114
+                            80
+                            10
+                            3
+                            114
+                            33
+                            120
+                            34
+                            96
+                            6
+                            59
+                            15
+                            37
+                            229
+                            176
+                            250
+                        )
+                        ''
+                        [Code]
+                            File Name: .\minesweeper.py
+                            Object Name: <genexpr>
+                            Qualified Name: Minesweeper.get_flag.<locals>.<genexpr>
+                            Arg Count: 1
+                            Pos Only Arg Count: 0
+                            KW Only Arg Count: 0
+                            Stack Size: 5
+                            Flags: 0x00000033 (CO_OPTIMIZED | CO_NEWLOCALS | CO_NESTED | CO_GENERATOR)
+                            [Names]
+                                'chr'
+                            [Locals+Names]
+                                '.0'
+                                'a'
+                                'b'
+                            [Constants]
+                                None
+                            [Disassembly]
+                                0       RETURN_GENERATOR                
+                                2       POP_TOP                         
+                                4       RESUME                          0
+                                6       LOAD_FAST                       0: .0
+                                8       FOR_ITER                        25 (to 60)
+                                10      UNPACK_SEQUENCE                 2
+                                14      STORE_FAST                      1: a
+                                16      STORE_FAST                      2: b
+                                18      LOAD_GLOBAL                     1: NULL + chr
+                                30      LOAD_FAST                       1: a
+                                32      LOAD_FAST                       2: b
+                                34      BINARY_OP                       12 (^)
+                                38      PRECALL                         1
+                                42      CALL                            1
+                                52      YIELD_VALUE                     
+                                54      RESUME                          1
+                                56      POP_TOP                         
+                                58      JUMP_BACKWARD                   26 (to 8)
+                                60      LOAD_CONST                      0: None
+                                62      RETURN_VALUE                    
+                            [Exception Table]
+                        'HL4{'
+                        '}'
+                    [Disassembly]
+                        0       RESUME                          0
+                        2       BUILD_LIST                      0
+                        4       STORE_FAST                      1: positions
+                        6       LOAD_GLOBAL                     1: NULL + range
+                        18      LOAD_FAST                       0: self
+                        20      LOAD_ATTR                       1: rows
+                        30      PRECALL                         1
+                        34      CALL                            1
+                        44      GET_ITER                        
+                        46      FOR_ITER                        71 (to 190)
+                        48      STORE_FAST                      2: y
+                        50      LOAD_GLOBAL                     1: NULL + range
+                        62      LOAD_FAST                       0: self
+                        64      LOAD_ATTR                       2: cols
+                        74      PRECALL                         1
+                        78      CALL                            1
+                        88      GET_ITER                        
+                        90      FOR_ITER                        48 (to 188)
+                        92      STORE_FAST                      3: x
+                        94      LOAD_FAST                       0: self
+                        96      LOAD_ATTR                       3: board
+                        106     LOAD_FAST                       2: y
+                        108     BINARY_SUBSCR                   
+                        118     LOAD_FAST                       3: x
+                        120     BINARY_SUBSCR                   
+                        130     LOAD_CONST                      1: '1'
+                        132     COMPARE_OP                      2 (==)
+                        138     POP_JUMP_FORWARD_IF_FALSE       23 (to 186)
+                        140     LOAD_FAST                       1: positions
+                        142     LOAD_METHOD                     4: append
+                        164     LOAD_FAST                       2: y
+                        166     LOAD_FAST                       3: x
+                        168     BUILD_TUPLE                     2
+                        170     PRECALL                         1
+                        174     CALL                            1
+                        184     POP_TOP                         
+                        186     JUMP_BACKWARD                   49 (to 90)
+                        188     JUMP_BACKWARD                   72 (to 46)
+                        190     LOAD_CONST                      2: <CODE> <listcomp>
+                        192     MAKE_FUNCTION                   0
+                        194     LOAD_FAST                       1: positions
+                        196     GET_ITER                        
+                        198     PRECALL                         0
+                        202     CALL                            0
+                        212     STORE_FAST                      4: yx_hex_codes
+                        214     BUILD_LIST                      0
+                        216     LOAD_CONST                      3: (82, 126, 116, 19, 114, 80, 10, 3, 114, 33, 120, 34, 96, 6, 59, 15, 37, 229, 176, 250)
+                        218     LIST_EXTEND                     1
+                        220     STORE_FAST                      5: mask
+                        222     LOAD_CONST                      4: ''
+                        224     LOAD_METHOD                     5: join
+                        246     LOAD_CONST                      5: <CODE> <genexpr>
+                        248     MAKE_FUNCTION                   0
+                        250     LOAD_GLOBAL                     13: NULL + zip
+                        262     LOAD_FAST                       4: yx_hex_codes
+                        264     LOAD_FAST                       5: mask
+                        266     PRECALL                         2
+                        270     CALL                            2
+                        280     GET_ITER                        
+                        282     PRECALL                         0
+                        286     CALL                            0
+                        296     PRECALL                         1
+                        300     CALL                            1
+                        310     STORE_FAST                      6: message
+                        312     LOAD_CONST                      6: 'HL4{'
+                        314     LOAD_FAST                       6: message
+                        316     FORMAT_VALUE                    0 (FVC_NONE)
+                        318     LOAD_CONST                      7: '}'
+                        320     BUILD_STRING                    3
+                        322     RETURN_VALUE                    
+                    [Exception Table]
+                (
+                    8
+                    8
+                    10
+                )
+                (
+                    'return'
+                    None
+                )
+            [Disassembly]
+                0       RESUME                          0
+                2       LOAD_NAME                       0: __name__
+                4       STORE_NAME                      1: __module__
+                6       LOAD_CONST                      0: 'Minesweeper'
+                8       STORE_NAME                      2: __qualname__
+                10      LOAD_CONST                      1: '\n  Genera un tablero de Buscaminas mediante el\n  generador de número pseudoaleatorios XorLCG.\n  '
+                12      STORE_NAME                      3: __doc__
+                14      NOP                             
+                16      NOP                             
+                18      NOP                             
+                20      LOAD_CONST                      19: (8, 8, 10)
+                22      LOAD_CONST                      4: 'rows'
+                24      LOAD_NAME                       4: int
+                26      LOAD_CONST                      5: 'cols'
+                28      LOAD_NAME                       4: int
+                30      LOAD_CONST                      6: 'mines'
+                32      LOAD_NAME                       4: int
+                34      BUILD_TUPLE                     6
+                36      LOAD_CONST                      7: <CODE> __init__
+                38      MAKE_FUNCTION                   5
+                40      STORE_NAME                      5: __init__
+                42      LOAD_CONST                      8: <CODE> _place_mines
+                44      MAKE_FUNCTION                   0
+                46      STORE_NAME                      6: _place_mines
+                48      LOAD_CONST                      9: 'y'
+                50      LOAD_NAME                       4: int
+                52      LOAD_CONST                      10: 'x'
+                54      LOAD_NAME                       4: int
+                56      LOAD_CONST                      11: 'return'
+                58      LOAD_NAME                       4: int
+                60      BUILD_TUPLE                     6
+                62      LOAD_CONST                      12: <CODE> _count_adjacent_mines
+                64      MAKE_FUNCTION                   4
+                66      STORE_NAME                      7: _count_adjacent_mines
+                68      LOAD_CONST                      20: ('return', None)
+                70      LOAD_CONST                      14: <CODE> _calculate_numbers
+                72      MAKE_FUNCTION                   4
+                74      STORE_NAME                      8: _calculate_numbers
+                76      LOAD_CONST                      15: <CODE> reveal_all
+                78      MAKE_FUNCTION                   0
+                80      STORE_NAME                      9: reveal_all
+                82      LOAD_CONST                      16: 'num'
+                84      LOAD_NAME                       4: int
+                86      LOAD_CONST                      11: 'return'
+                88      LOAD_NAME                       4: int
+                90      BUILD_TUPLE                     4
+                92      LOAD_CONST                      17: <CODE> count_numbers
+                94      MAKE_FUNCTION                   4
+                96      STORE_NAME                      10: count_numbers
+                98      LOAD_CONST                      18: <CODE> get_flag
+                100     MAKE_FUNCTION                   0
+                102     STORE_NAME                      11: get_flag
+                104     LOAD_CONST                      13: None
+                106     RETURN_VALUE                    
+            [Exception Table]
+        'Minesweeper'
+        10
+        25
+        (
+            'rows'
+            'cols'
+            'mines'
+        )
+        None
+    [Disassembly]
+        0       RESUME                          0
+        2       PUSH_NULL                       
+        4       LOAD_BUILD_CLASS                
+        6       LOAD_CONST                      0: <CODE> XorLCG
+        8       MAKE_FUNCTION                   0
+        10      LOAD_CONST                      1: 'XorLCG'
+        12      PRECALL                         2
+        16      CALL                            2
+        26      STORE_NAME                      0: XorLCG
+        28      PUSH_NULL                       
+        30      LOAD_BUILD_CLASS                
+        32      LOAD_CONST                      2: <CODE> Minesweeper
+        34      MAKE_FUNCTION                   0
+        36      LOAD_CONST                      3: 'Minesweeper'
+        38      PRECALL                         2
+        42      CALL                            2
+        52      STORE_NAME                      1: Minesweeper
+        54      PUSH_NULL                       
+        56      LOAD_NAME                       1: Minesweeper
+        58      LOAD_CONST                      4: 10
+        60      LOAD_CONST                      4: 10
+        62      LOAD_CONST                      5: 25
+        64      KW_NAMES                        6: ('rows', 'cols', 'mines')
+        66      PRECALL                         3
+        70      CALL                            3
+        80      STORE_NAME                      2: game
+        82      LOAD_NAME                       2: game
+        84      LOAD_METHOD                     3: reveal_all
+        106     PRECALL                         0
+        110     CALL                            0
+        120     POP_TOP                         
+        122     LOAD_CONST                      7: None
+        124     RETURN_VALUE                    
+    [Exception Table]
