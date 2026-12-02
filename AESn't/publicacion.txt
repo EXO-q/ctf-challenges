@@ -1,0 +1,20 @@
+He implementado mi propia versión de AES.
+
+No fue sencillo. Tuve que familiarizarme con varios conceptos matemáticos que son la base del algoritmo, y comprenderlos de verdad antes de tocar una sola línea. Pero lo logré.
+
+Esto me da una ventaja sobre otras implementaciones: no sabes cuáles son los parámetros que elegí. No podrás descifrar mis mensajes aunque conozcas mi clave y mi texto cifrado.
+
+Sé lo que estás pensando: ¿cambiar el estándar no introduce vulnerabilidades criptográficas? La respuesta es que no necesariamente. Solo hay que ser cuidadoso, y lo he sido.
+
+Se mantuvieron las propiedades que importan: uniformidad diferencial 4, no linealidad 112, grado algebraico 7, MixColumns MDS, y el S-box no tiene puntos fijos ni puntos fijos opuestos.
+
+Lo que he cambiado realmente son tres características del cifrado:
+
+1. El polinomio irreducible que define GF(2^8).
+2. La constante de la transformación afín para la S-box.
+3. El valor inicial de las constantes de ronda.
+
+Para demostrar mi punto, aquí te dejo mi clave y mi bandera. Si tengo razón, no leerás nada.
+
+Clave: zYhuahvbPk9uxCMe
+Secreto cifrado: 591f45cae7e9c33998143ed47052af4182928ae20c64d1d8255ab34809073b7d691e2eecf04eee25c54ce4a41ba4c1f3

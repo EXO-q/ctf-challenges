@@ -1,0 +1,1 @@
+Un investigador que desconfía de NIST construyó su propia variante de AES y publicó un manifiesto desafiando a cualquiera a descifrar su mensaje. Adjunto encontrarás su publicación, junto con la clave y el secreto cifrado.
